@@ -1,0 +1,2 @@
+# automatic_dam_gate_controlsystem_with_caution_alarm
+This automated system ensures dam safety through a seamless loop. Probes detect water levels, sending signals to a microcontroller that displays status on an LCD. If levels breach safety limits, the controller triggers a buzzer alert and activates a DC motor via a driver to open the gate. Once water recedes, the motor reverses to secure the dam.
